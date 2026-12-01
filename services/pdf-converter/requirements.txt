@@ -1,5 +1,5 @@
 fastapi==0.163.1
-uvicorn==0.54.0
+uvicorn==0.55.0
 httpx==0.28.1
 pymupdf==1.28.2
 pymupdf4llm==1.28.2
